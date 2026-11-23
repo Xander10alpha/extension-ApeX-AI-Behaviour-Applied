@@ -16,3 +16,5 @@ tags:
 family:
 - name: apex-ai-behaviour
   root: true
+  members:
+  - ApeX-AI-Behaviour
